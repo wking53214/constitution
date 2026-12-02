@@ -3,7 +3,7 @@
 The Constitution of ≡TACK, Version 4.0, status "Developed Candidate". This repository holds one document and no code.
 
 - Document: [`CONSTITUTION_v4.0.md`](CONSTITUTION_v4.0.md), a text charter (about 37 KB). Its own header calls it a "Foundational Internal Governance Instrument".
-- Last checked 2026-11-15 at commit `c1069b6`. Owner: William N. King. No `LICENSE` file is in this repository (UNKNOWN which license applies; the owner's other repositories use Apache-2.0).
+- Last checked 2026-11-15 at commit `c1069b6`. Owner: William N. King. License: Apache-2.0 (`LICENSE`).
 
 ## Role Within ≡TACK
 
