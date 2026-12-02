@@ -3,7 +3,7 @@
 The Constitution of ≡TACK, Version 4.0, status "Developed Candidate". This repository holds one document and no code.
 
 - Document: [`CONSTITUTION_v4.0.md`](CONSTITUTION_v4.0.md), a text charter (about 37 KB). Its own header calls it a "Foundational Internal Governance Instrument".
-- Last checked 2026-11-15 at commit `c1069b6`. Owner: William N. King. No `LICENSE` file is in this repository (UNKNOWN which license applies; the owner's other repositories use Apache-2.0).
+- Last checked 2026-11-15 at commit `c1069b6`. Owner: William N. King. License: Apache-2.0 (`LICENSE`).
 
 ## Role Within ≡TACK
 
@@ -11,7 +11,7 @@ The Constitution of ≡TACK, Version 4.0, status "Developed Candidate". This rep
 - **What it owns.** The wording of those principles and of the articles below. It is the one place the principles are written down.
 - **What the document claims for itself.** Article I declares it the highest internal governing instrument of ≡TACK within its lawful domain, and says the governance instruments and implementations under it are to conform to it. That is a statement in the text. This repository holds no record that the document was adopted, and nothing here checks conformance (INSPECTED 2026-11-18: the repository is one file in one commit).
 - **What it does not own.** Any code, test, enforcement or evidence. Nothing in this repository checks that another repository follows it. It does not claim supremacy over external law (its own Article I and V set that limit).
-- **Depends on / depended on by.** It imports nothing. Whether any repository cites or checks it: UNKNOWN (not inspected in this pass). The CNS repository is the one that holds machine-checked contracts; this document is not one of them.
+- **Depends on / depended on by.** It imports nothing. CCC cites it as the source of Constitution v4.0 for rule CCC-HISTORY-003 (`CCC/README.md`, `CCC/decisions/DEC-0002_v1.md`, `CCC/IMPLEMENTATION.md`); no repository checks it by machine (checked 2026-12-01 across the 46 public repositories). The CNS repository is the one that holds machine-checked contracts; this document is not one of them.
 - **Verified versus declared.** Everything here is declared. No claim in this document has been verified by running anything.
 - **Status.** A candidate. Its own status line says "Developed Candidate". Article XV says an amendment needs a formally established amendment process and, with a narrow exception, that no single actor may amend the text alone. It also says a change in practice, interpretation or implementation cannot quietly amend the text. No amendment process is written down in this repository (INSPECTED 2026-11-18). Whether one exists elsewhere is UNKNOWN.
 
