@@ -1,9 +1,10 @@
 # constitution
 
-The Constitution of ≡TACK, Version 4.0, status "Developed Candidate". This repository holds one document and no code.
+The Constitution of ≡TACK, Version 4.0, status "Developed Candidate". This repository holds that document, one proposed revision of it (Version 4.1, not ratified), and no code.
 
 - Document: [`CONSTITUTION_v4.0.md`](CONSTITUTION_v4.0.md), a text charter (about 37 KB). Its own header calls it a "Foundational Internal Governance Instrument".
 - Last checked 2026-11-15 at commit `c1069b6`. Owner: William N. King. License: Apache-2.0 (`LICENSE`).
+- Proposed revision: [`CONSTITUTION_v4.1.md`](CONSTITUTION_v4.1.md), status "Proposed Candidate, not ratified" (added 2026-12-04). It is v4.0 with one section added, Article VIII Section 5, which covers combining authorities that are each insufficient for an action. It answers the "coalition authority manufacture" finding of a RACE red-team review (2026-10-05). v4.0 is left unchanged because Article XV forbids hidden and unilateral amendment and no amendment process is written down here. Adopting v4.1 is the owner's decision.
 
 ## Role Within ≡TACK
 
