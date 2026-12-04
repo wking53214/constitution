@@ -5,6 +5,7 @@ DEVELOPED CONSTITUTIONAL GOVERNANCE CHARTER
 Status: Proposed Candidate, not ratified
 Version: 4.1
 Based on: Version 4.0 (Developed Candidate)
+Change from 4.0: Article VIII, Section 5 added (proposed)
 Domain: Constitutional Governance of ≡TACK / STACK
 Classification: Foundational Internal Governance Instrument
 
@@ -328,6 +329,12 @@ Delegation does not transform the delegate into the ultimate source of that auth
 Section 4. Revocation
 
 Delegated authority shall remain subject to lawful revocation where revocation is permitted.
+
+Section 5. No Authority by Combination
+
+Combining, aggregating, chaining, or delegating between authorities that are each insufficient for an action does not make them sufficient for that action.
+
+Sufficiency comes only from an authority that is itself sufficient for the action under this Constitution.
 
 ⸻
 
