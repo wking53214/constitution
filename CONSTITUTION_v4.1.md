@@ -336,6 +336,8 @@ Combining, aggregating, chaining, or delegating between authorities that are eac
 
 Sufficiency comes only from an authority that is itself sufficient for the action under this Constitution.
 
+An authority that a legitimate source constitutes as a whole, such as a defined human body under Article III, Section 1, is one authority. The votes or signatures of its members, given as that body's established procedure, are how it acts; they are not a combination of separate authorities under this Section.
+
 ⸻
 
 ARTICLE IX — SEPARATION OF GOVERNANCE FUNCTIONS
