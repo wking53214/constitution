@@ -271,3 +271,55 @@ These are INFERRED from the text. Under Articles XXII Section 2 and LVI they are
 | OD-6 | Who ratifies, and at what threshold? | A two-person rule; B owner under an express grant; C amendment council with quorum and supermajority | 9 |
 | OD-7 | What happens to a ratified file's status line? | A header-only commit with both hashes recorded; B file never changes; C status written in before review | 10 |
 | OD-8 | How is ratification announced and authenticated? | A README, record, unsigned tag; B plus signed tag; C plus notices in citing repositories | 11 |
+
+## 17. Path to adopting v4.1
+
+This section applies the process above to `CONSTITUTION_v4.1.md`. It assumes the process has been adopted; until then no step below can start, and DR-G9-010 stays OPEN.
+
+**Where things stand** (EXECUTED and INSPECTED 2026-12-04, at merge `e73a650` on `main`):
+
+| Item | Value |
+|---|---|
+| v4.0 text | `CONSTITUTION_v4.0.md`, SHA-256 `4b810e0eec071ed2c85f75278b73cc2367d358b145c9dcd74f88f5eae6c32185`, added in `c1069b6`, never edited since |
+| v4.1 text | `CONSTITUTION_v4.1.md`, SHA-256 `c4855a6979f8cfa2d5cf987945fe4af21e79cb87c9041bdcd4cb02ed00c84160`, added in `8faacaa` and `7f0b453`, merged in `e73a650` |
+| Difference | Header lines 5 to 8 (status, version, base, change note) and Article VIII Section 5, "No Authority by Combination" (v4.1 lines 333 to 337). Nothing else differs. |
+| Status | v4.1: "Proposed Candidate, not ratified". v4.0: "Developed Candidate", with no adoption record. |
+| Drafted by | An AI agent (the two v4.1 commits are authored by Claude), from a RACE red-team finding of 2026-10-05 (DR-G9-010). |
+| Proposer of record | None yet. |
+
+**Steps:**
+
+1. **Owner decisions.** The owner decides OD-1 to OD-8 and records each choice. These choices are governance, not amendments, but OD-2 and OD-6 concern amendment authority and so follow Section 5 item 2.
+2. **Adopt the process.** This process is adopted as OD-2 provides, and `AMENDMENT_RECORD.md` is created with that adoption as its first entry. S43-003 can close when that entry exists, not before.
+3. **Fix the starting point (OD-1).**
+   - Option A: an entry records v4.0 (hash above) as in force from a stated date and on stated authority. v4.1 is then an amendment, and the diff under review is the one in the table above.
+   - Option B: v4.0 is recorded as a candidate never adopted. v4.1 is reviewed as an initial adoption, and the review covers its whole text.
+   - Option C: v4.0 goes through steps 4 to 10 as an initial adoption first; then v4.1 goes through them as an amendment.
+4. **Proposer of record (OD-3).** A human entitled under OD-3 adopts v4.1 as their proposal and submits it with: the hash above, the base version and its hash, the diff, their reasons in their own words, the findings it answers (DR-G9-010), and an AI involvement statement naming the AI agent that drafted it and saying the underlying red-team finding was itself produced with an AI system. The submission is the record entry that starts the waiting period. The time v4.1 has already spent on `main` does not count (Section 6 item 4; Section 14, "Not amendments", item 1).
+5. **Classification and track.** Constitutional: VIII.5 changes what must remain true about where sufficient authority comes from (Article IV Section 4). Track: heightened, because it affects authority origin and anti-capture protections (Article XV Section 3), and through conflict C2 it may affect amendment authority itself. Version number: MINOR (Section 10 item 2), since it narrows no existing protection, which matches "4.1". Minimality check: the reviewer states whether VIII.5 overlaps Articles XXXVI (chains of unauthorized delegation), XXXVII (collective AI action) and XLIX (authority laundering). Those cover AI systems and unauthorized chains; VIII.5 covers any authorities, human ones included, so the overlap is partial (INFERRED).
+6. **Independent review (OD-4), heightened.** Beyond the items in Section 12, the review answers in writing:
+   1. Conflict C2: once VIII.5 is in force, can a multi-member ratifying authority under OD-6 option A or C still ratify later amendments? If the reading in Section 15 C2 is not accepted, then either only OD-6 option B remains workable after v4.1, or VIII.5 is reworded, which makes a new proposal with a new hash and restarts the review and waiting period.
+   2. The same question for any intended joint control (for example two-person control, where each signer is insufficient alone by design). Does VIII.5 forbid it, or is the pair one authority that is itself sufficient?
+   3. Who decides whether an authority is "itself sufficient for the action under this Constitution", and could that question be used to deny a legitimate authority (a capture route under Article XVI)?
+   4. Authority-origin analysis: VIII.5 grants no authority to anyone; the review confirms that and names any actor whose practical power it increases.
+   5. Reversal plan: v4.0 stays on file unchanged; reversal would be a later amendment removing VIII.5.
+   6. AI influence: both the finding and the text came from AI systems, and VIII.5 concerns authority itself, so the review says whether AI influence shaped it in a way Article XLIX makes reviewable, and how it was checked.
+   AI systems may help prepare these answers; the signed conclusion is the reviewer's (Section 13).
+7. **Waiting period (OD-5), heightened length,** counted from the step 4 entry and restarted by any change to the text.
+8. **Ratification (OD-6), heightened threshold.** The decision names the hash of the reviewed text (`c4855a69...` in full, or the hash of a revised text after step 6). It records the ratifying authority's Article VIII Section 1 attributes, the threshold met, and every dissent with a written answer. No AI system takes part in the decision.
+9. **Versioning and record (OD-7).** Under option A, a header-only commit changes v4.1's status lines and the record holds both hashes. Under option B, the file is left as it is. Under option C, the header must be rewritten before step 4, so the hash above is replaced before review starts. In every case `CONSTITUTION_v4.0.md` is not edited; the README and the record say whether it is superseded (OD-1 A or C) or was never adopted (OD-1 B). The Amendment Record entry carries every Article VII field from Section 10. An AI agent may prepare the commit and the entry only after the decision is recorded and a human instructs that step (Section 13 item 6).
+10. **Announcement (OD-8).** The README states that v4.1 is in force from its effective date; the tag `constitution-v4.1` is placed on the commit holding the ratified text; CCC, which cites v4.0 for rule CCC-HISTORY-003, is told and decides for itself whether to cite v4.1 (Article LIX).
+11. **Close the findings.** DR-G9-010 closes when the record shows v4.1 ratified. If v4.1 is rejected, the rejection and its review stay in the record (Article XVIII), and the owner records whether DR-G9-010 stays OPEN or is closed as rejected, with the reason.
+12. **Challenge.** The ratification stays open to challenge under Section 14.
+
+**Who acts at each step:**
+
+| Step | Acts | AI may |
+|---|---|---|
+| 1 to 3 | Owner, or the authority named in OD-2 | Lay out options and consequences |
+| 4 | Proposer of record | Prepare the diff, hashes and draft statement for the proposer to adopt or change |
+| 5 and 6 | Proposer and independent reviewer | Analyze, red-team, check consistency; never sign or classify finally |
+| 7 | Nobody; time passes | Nothing |
+| 8 | Ratifying authority | Nothing |
+| 9 and 10 | Ratifying authority, or whoever it instructs | Carry out instructed mechanical steps after the decision is recorded |
+| 11 and 12 | Owner; challengers; reviewer of challenges | Prepare ledger and record entries on instruction |
