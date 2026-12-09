@@ -38,3 +38,24 @@ Read the document itself for exact wording. This README summarizes subjects only
 - It is not software, and it is not a verifier. Having a constitution does not mean any system complies with it.
 - It is not legal advice or a legally binding instrument by itself.
 - Article IV keeps the principles separate from governance and from implementation. A mechanism that enforces a rule does not become constitutional because of that.
+
+## Files and integrity
+
+Files at this commit (hashes computed 2026-12-09; recompute with `sha256sum CONSTITUTION_v4.0.md CONSTITUTION_v4.1.md`):
+
+| File | What it is | Status | SHA-256 |
+|---|---|---|---|
+| `CONSTITUTION_v4.0.md` | The charter | Developed Candidate, never adopted (OD-1, `OWNER_DECISIONS.md`) | `4b810e0eec071ed2c85f75278b73cc2367d358b145c9dcd74f88f5eae6c32185` |
+| `CONSTITUTION_v4.1.md` | v4.0 plus Article VIII Section 5 | Proposed Candidate, not ratified | `c365fa0145756ed8e0805b7066ec0bd5dbe8373879db88863ed34886c927ac88` |
+| `AMENDMENT_PROCESS_PROPOSAL.md` | Draft amendment process | Proposal, not adopted | not recorded here |
+| `OWNER_DECISIONS.md` | The owner's choices on the proposal | Owner's record; adopts and ratifies nothing | not recorded here |
+
+`CLAUDE.md` holds the standing rules for agent runs, and `LICENSE` is Apache-2.0.
+
+## Is it binding?
+
+No code enforces it, and no repository checks conformance to it. Per `OWNER_DECISIONS.md` (OD-1), no version is in force yet. Treat it as a statement of intent, not as a rule that anything is held to.
+
+## How to cite
+
+Name the version, its status and the file hash, for example: "Constitution of ≡TACK, Version 4.0 (Developed Candidate, not adopted), `CONSTITUTION_v4.0.md`, SHA-256 `4b810e0e...`, repository `wking53214/constitution`." Give the commit as well, because the hash covers one file's bytes and the text can change in a later commit.
