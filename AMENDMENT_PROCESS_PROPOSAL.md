@@ -282,7 +282,7 @@ This section applies the process above to `CONSTITUTION_v4.1.md`. It assumes the
 |---|---|
 | v4.0 text | `CONSTITUTION_v4.0.md`, SHA-256 `4b810e0eec071ed2c85f75278b73cc2367d358b145c9dcd74f88f5eae6c32185`, added in `c1069b6`, never edited since |
 | v4.1 text | `CONSTITUTION_v4.1.md`, SHA-256 `c365fa0145756ed8e0805b7066ec0bd5dbe8373879db88863ed34886c927ac88` (2026-12-04, after the C2 clarification was added to Article VIII Section 5 by owner decision). The earlier text, SHA-256 `c4855a6979f8cfa2d5cf987945fe4af21e79cb87c9041bdcd4cb02ed00c84160`, was added in `8faacaa` and `7f0b453` and merged in `e73a650`; it was never submitted for review |
-| Difference | Header lines 5 to 8 (status, version, base, change note) and Article VIII Section 5, "No Authority by Combination" (v4.1 lines 333 to 337). Nothing else differs. |
+| Difference | Header lines 5 to 8 (status, version, base, change note) and Article VIII Section 5, "No Authority by Combination" (v4.1 lines 333 to 339). Nothing else differs. |
 | Status | v4.1: "Proposed Candidate, not ratified". v4.0: "Developed Candidate", with no adoption record. |
 | Drafted by | An AI agent (the two v4.1 commits are authored by Claude), from a RACE red-team finding of 2026-10-05 (DR-G9-010). |
 | Proposer of record | None yet. |
